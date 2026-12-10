@@ -1,0 +1,358 @@
+KICK THE CHUDDY 2.0 - YOUR OWN ICONS
+====================================
+
+Drop a PNG in this folder with one of the names below and the game uses it instead of
+that emoji everywhere: the hotbar, the skill tree, the wardrobe, the grave, the cursor.
+No code changes needed. Reload the game to see it.
+
+Tips: transparent background, roughly square (about 128x128 is plenty), MS Paint style.
+
+EASIEST WAY: open the drawing sheets in icons/templates/ in MS Paint (sheet-1 has the
+icons you see most). Draw inside the grey boxes and save. Then run
+    python icons/templates/slice.py
+or ask Claude to. Every box you drew in becomes the right file here, background removed.
+Empty boxes are skipped, so you can do a few at a time.
+
+Some files cover several things (shown under the name) because they share an emoji.
+
+Also optional: put thief.png next to chuddy2.html (not in this folder) to give the
+burglar your own face.
+
+hand-open.png   (now: ✋)
+    - weapon: Hand (the open hand cursor)
+flipflop.png   (now: 🧸)
+    - weapon: Funko-Pop
+    - skill: Funko-Pop Mastery
+knuckles.png   (now: 🥊)
+    - weapon: Bare Knuckles
+    - skill: Bare Knuckles Mastery
+chicken.png   (now: 🍗)
+    - weapon: Chicken Tendy
+    - skill: Chicken Tendy Mastery
+tomato.png   (now: 🍅)
+    - weapon: Tomato
+    - skill: Tomato Mastery
+bat.png   (now: 🏏)
+    - weapon: Baseball Bat
+    - skill: Baseball Bat Mastery
+pan.png   (now: 🍳)
+    - weapon: Frying Pan
+    - skill: Frying Pan Mastery
+taser.png   (now: ⚡)
+    - weapon: Taser
+    - skill: Taser Mastery
+hammer.png   (now: 🔨)
+    - weapon: Sledgehammer
+    - skill: Sledgehammer Mastery
+saber.png   (now: 🗡️)
+    - weapon: Laser Sword
+    - skill: Laser Sword Mastery
+dryer.png   (now: 💨)
+    - weapon: Fart
+    - skill: Fart Mastery
+firecracker.png   (now: 🧨)
+    - weapon: Firecracker
+    - skill: Firecracker Mastery
+anvil.png   (now: anvil)
+    - weapon: Anvil
+    - skill: Anvil Mastery
+gun.png   (now: 🔫)
+    - weapon: The Gun
+hand-closed.png   (now: ✊)
+    - the Hand while clicking / holding him
+tear.png   (now: 💧)
+    - tears
+    - skill: Liquid Assets
+ff_snap.png   (now: 🔁)
+    - skill: Snap Back
+kn_12.png   (now: ✌️)
+    - skill: One-Two
+ch_squeak.png   (now: 🎵)
+    - skill: Squeaky Clean
+bat_hr.png   (now: ⚾)
+    - skill: Home Run
+pan_head.png   (now: 🔔)
+    - skill: Perfect Pitch
+    - Music: Sigma Phonk
+ham_after.png   (now: 🌋)
+    - skill: Aftershock
+    - Floor: The Floor Is Lava
+saber_dbl.png   (now: 💫)
+    - skill: Double-Bladed
+grandmaster.png   (now: 🥋)
+    - skill: Grandmaster
+tom_bulk.png   (now: 🧺)
+    - skill: Produce Aisle
+tz_volt.png   (now: 🔋)
+    - skill: Overvolt
+hd_turbo.png   (now: 🌪️)
+    - skill: Turbo Setting
+bm_fuse.png   (now: ⏱️)
+    - skill: Short Fuse
+bm_cluster.png   (now: 🎆)
+    - skill: Cluster Pack
+an_rain.png   (now: ☔)
+    - skill: Anvil Rain
+dealer.png   (now: 💼)
+    - skill: Arms Dealer
+    - skill: Side Hustle
+range.png   (now: 🎯)
+    - skill: Firing Range
+hustle.png   (now: 💵)
+    - skill: Hustle
+crit.png   (now: 🍀)
+    - skill: Lucky Shots
+combo.png   (now: 🔗)
+    - skill: Combo Breaker
+critx.png   (now: 💥)
+    - skill: Brutal Crits
+rhythm.png   (now: 🥁)
+    - skill: Rhythm
+fever.png   (now: 🔥)
+    - skill: Fever Mode
+momentum.png   (now: 📈)
+    - skill: Momentum
+    - Poster: We're So Back
+jackpot.png   (now: 🎰)
+    - skill: Jackpot
+feverx.png   (now: 🌡️)
+    - skill: Fever Pitch
+feverd.png   (now: ♨️)
+    - skill: Lingering Fever
+venture.png   (now: 🏦)
+    - skill: Venture Capital
+offshore.png   (now: 🏝️)
+    - skill: Offshore Account
+inflation.png   (now: 🎈)
+    - skill: Inflation
+check.png   (now: 📋)
+    - skill: Background Check
+chestfreq.png   (now: 🧲)
+    - skill: Treasure Magnet
+chestloot.png   (now: 💰)
+    - skill: Deep Pockets
+offline.png   (now: 🌙)
+    - skill: Night Shift
+goldchest.png   (now: ✨)
+    - skill: Golden Chests
+map.png   (now: 🗺️)
+    - skill: Treasure Map
+detector.png   (now: 📡)
+    - skill: Metal Detector
+lucky.png   (now: 🎁)
+    - skill: Lucky Find
+safe.png   (now: 🔐)
+    - skill: Gun Safe
+merch.png   (now: 👕)
+    - skill: Merch Stand
+    - Wardrobe button
+merchx.png   (now: 📸)
+    - skill: Viral Shirt
+slapper.png   (now: 🤖)
+    - skill: Auto-Slapper
+slapspd.png   (now: 🔧)
+    - skill: Hydraulics
+slapx.png   (now: 🧤)
+    - skill: Titanium Glove
+pigeon.png   (now: 🐦)
+    - skill: Pigeon
+pigx.png   (now: 🍞)
+    - skill: Bread Crumbs
+flock.png   (now: 🕊️)
+    - skill: Flock Mentality
+    - skill: Kind Words
+roomba.png   (now: 🧹)
+    - skill: Robo-Vac
+roomx.png   (now: 🌀)
+    - skill: Spinning Brushes
+roomspd.png   (now: 🏎️)
+    - skill: Turbo Mode
+dancers.png   (now: 🕺)
+    - skill: Soy Dance Crew
+dancex.png   (now: 💃)
+    - skill: Choreography
+union.png   (now: 📢)
+    - skill: Union Rates
+overlord.png   (now: 🦾)
+    - skill: Machine Uprising
+wallpay.png   (now: 🧱)
+    - skill: Brick Walls
+    - Wallpaper: Brick
+throwpow.png   (now: 💪)
+    - skill: Strong Arms
+    - Outfit: Gym Sigma
+bounce.png   (now: 🏰)
+    - skill: Bouncy Castle
+ceiling.png   (now: 🍿)
+    - skill: Popcorn Ceiling
+lowgrav.png   (now: 🪐)
+    - skill: Low Gravity
+impactx.png   (now: 🤕)
+    - skill: Concussion Bonus
+noodle.png   (now: 🍜)
+    - skill: Wet Noodle
+trampoline.png   (now: 🤸)
+    - skill: Trampoline Floor
+newton.png   (now: 🍎)
+    - skill: Newton's Revenge
+tearsOn.png   (now: 😢)
+    - skill: Crocodile Tears
+tchance.png   (now: 🥺)
+    - skill: Sensitive Soul
+tvalue.png   (now: 🧂)
+    - skill: Salty
+tmagnet.png   (now: 🧻)
+    - skill: Tissue Box
+tjar.png   (now: 🏺)
+    - skill: Tear Jar
+tcrit.png   (now: 😭)
+    - skill: Ugly Crying
+thelp.png   (now: 🎻)
+    - skill: Sob Story
+tfever.png   (now: 🥵)
+    - skill: Meltdown
+tocean.png   (now: 🌊)
+    - skill: Ocean of Tears
+j_dual.png   (now: ⚔️)
+    - skill: Dual Wielding
+j_overtime.png   (now: ⏰)
+    - skill: Overtime
+    - Poster: Sigma Grindset
+j_insider.png   (now: 📊)
+    - skill: Insider Trading
+    - Stats button
+j_drones.png   (now: 📦)
+    - skill: Delivery Drones
+j_crash.png   (now: 🚗)
+    - skill: Crash Test Dummies
+j_whiplash.png   (now: 😵)
+    - skill: Whiplash
+j_feelings.png   (now: 💔)
+    - skill: Hurt Feelings
+permit.png   (now: 📜)
+    - skill: Gun Permit
+waiting.png   (now: ⏳)
+    - skill: Waiting Period
+grief.png   (now: 💸)
+    - skill: Grief Money
+florist.png   (now: 🌷)
+    - skill: Florist Discount
+    - flower: Tulip
+vigil.png   (now: 🕯️)
+    - skill: Candlelight Vigil
+    - flower: Candle
+eulogy.png   (now: 🎤)
+    - skill: Eulogy
+flower-wilted.png   (now: 🥀)
+    - flower: Wilted Rose
+flower-daisy.png   (now: 🌼)
+    - flower: Daisy
+flower-rose.png   (now: 🌹)
+    - flower: Red Rose
+flower-sunflower.png   (now: 🌻)
+    - flower: Sunflower
+flower-hibiscus.png   (now: 🌺)
+    - flower: Hibiscus
+flower-blossom.png   (now: 🌸)
+    - flower: Cherry Blossom
+flower-bouquet.png   (now: 💐)
+    - flower: Bouquet
+    - Flowers button
+flower-wreath.png   (now: 🏵️)
+    - flower: Wreath
+flower-angel.png   (now: 👼)
+    - flower: Angel Statue
+outfit-classic.png   (now: 🧍)
+    - Outfit: Classic Chuddy
+outfit-crypto.png   (now: 🪙)
+    - Outfit: Crypto Bro
+outfit-hoodie.png   (now: 🧥)
+    - Outfit: NPC Hoodie
+outfit-jersey.png   (now: 🏀)
+    - Outfit: Jersey Chud
+outfit-fedora.png   (now: 🎩)
+    - Outfit: M'Lord
+outfit-aloha.png   (now: 🌴)
+    - Outfit: Aloha Chud
+outfit-varsity.png   (now: 🎓)
+    - Outfit: Varsity Chud
+outfit-commentator.png   (now: 🎙️)
+    - Outfit: Commentator
+outfit-trans.png   (now: 👗)
+    - Outfit: Trans Chud
+outfit-weeb.png   (now: 🍥)
+    - Outfit: Weeb Chud
+outfit-popstar.png   (now: 🌟)
+    - Outfit: Pop Star Chud
+outfit-gold.png   (now: 🏆)
+    - Outfit: Golden Chuddy
+outfit-darklord.png   (now: 🦹)
+    - Outfit: Dark Lord
+poster-nothing.png   (now: 🖼️)
+    - Poster: Nothing Ever Happens
+poster-over.png   (now: 📉)
+    - Poster: It's So Over
+poster-grass.png   (now: 🌱)
+    - Poster: Touch Grass
+poster-cope.png   (now: 😤)
+    - Poster: Cope & Seethe
+poster-billions.png   (now: 📃)
+    - Poster: Billions Must Die
+poster-wellwell.png   (now: 🪣)
+    - Poster: Well Well Well
+poster-hang.png   (now: 🙃)
+    - Poster: Hang In There
+poster-clock.png   (now: 🕰️)
+    - Poster: Look At The Time
+finish-default.png   (now: ⚪)
+    - Weapon Skin: Factory
+finish-ice.png   (now: 🧊)
+    - Weapon Skin: Frostbite
+finish-toxic.png   (now: ☢️)
+    - Weapon Skin: Toxic
+finish-blood.png   (now: 🩸)
+    - Weapon Skin: Crimson
+finish-shadow.png   (now: 🌑)
+    - Weapon Skin: Shadow
+finish-gold.png   (now: 🟡)
+    - Weapon Skin: Solid Gold
+finish-rainbow.png   (now: 🌈)
+    - Weapon Skin: Rainbow
+music-doomer.png   (now: 🎧)
+    - Music: Doomer Lo-Fi
+music-elevator.png   (now: 🎹)
+    - Music: Elevator Jazz
+music-chip.png   (now: 👾)
+    - Music: 8-Bit Cope
+music-synth.png   (now: 🌆)
+    - Music: Night Drive
+floor-wood.png   (now: 🪵)
+    - Floor: Floorboards
+floor-tiles.png   (now: 🔳)
+    - Floor: Bathroom Tiles
+floor-carpet.png   (now: 🟥)
+    - Floor: Red Carpet
+floor-grass.png   (now: 🌿)
+    - Floor: Grass (touched)
+floor-checker.png   (now: 🏁)
+    - Floor: Checkerboard
+floor-gold.png   (now: 🟨)
+    - Floor: Gold Bars
+wall-white.png   (now: 📄)
+    - Wallpaper: Blank Paper
+wall-stripes.png   (now: 🦓)
+    - Wallpaper: Stripes
+wall-polka.png   (now: 🔴)
+    - Wallpaper: Polka Dots
+wall-panel.png   (now: 🚪)
+    - Wallpaper: Wood Panelling
+wall-gamer.png   (now: 🎮)
+    - Wallpaper: Gamer RGB
+wall-space.png   (now: 🌌)
+    - Wallpaper: Deep Space
+menu-tree.png   (now: 🌳)
+    - Skill Tree button
+locked.png   (now: ❓)
+    - locked wardrobe items
+skin-tone.png   (now: 🎨)
+    - skin tone cards
